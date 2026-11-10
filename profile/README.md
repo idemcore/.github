@@ -5,7 +5,7 @@
 Every generated or scored token comes with a verifiable per-token receipt: a hash log that anyone can recompute and compare, without having to trust us.
 
 - 🌐 Website: <https://idemcore.net>
-- 📄 Paper: <https://doi.org/10.5281/zenodo.23851129>
+- 📄 Paper: <https://doi.org/10.5281/zenodo.23851128>
 - ✅ Verifier (open source, dependency-free Python): <https://github.com/idemcore/idemcore-verifier>
 - ✉️ Contact: [don.wick@idemcore.net](mailto:don.wick@idemcore.net)
 
