@@ -4,14 +4,32 @@
 
 Every generated or scored token comes with a verifiable per-token receipt: a hash log that anyone can recompute and compare, without having to trust us.
 
-- 🌐 Website: <https://idemcore.net>
-- 📄 Paper: <https://doi.org/10.5281/zenodo.23851128>
-- ✅ Verifier (open source, dependency-free Python): <https://github.com/idemcore/idemcore-verifier>
-- ✉️ Contact: [don.wick@idemcore.net](mailto:don.wick@idemcore.net)
+- **Website:** <https://idemcore.net>
+- **Console:** <https://console.idemcore.net>
+- **API docs (beta):** <https://idemcore.net/docs>
+- **CLI:** [`@idemcore/cli`](https://www.npmjs.com/package/@idemcore/cli)
+- **Verifier (open source, dependency-free Python):** <https://github.com/idemcore/idemcore-verifier>
+- **Paper:** <https://doi.org/10.5281/zenodo.23851128>
+- **Security & privacy:** [Security](https://idemcore.net/security) · [Privacy Policy](https://idemcore.net/privacy)
+- **Contact:** [don.wick@idemcore.net](mailto:don.wick@idemcore.net)
 
-To check the published measurements yourself:
+## Verify the published measurements
 
 ```sh
 git clone https://github.com/idemcore/idemcore-verifier
 cd idemcore-verifier && pip install . && idemcore-verify samples
 ```
+
+## Install the CLI
+
+```sh
+npm i -g @idemcore/cli
+```
+
+## SDKs and integrations
+
+- [idemcore-python](https://github.com/idemcore/idemcore-python): Python SDK for the Idemcore API
+- [idemcore-js](https://github.com/idemcore/idemcore-js): JavaScript/TypeScript SDK for the Idemcore API
+- [idemcore-mcp](https://github.com/idemcore/idemcore-mcp): MCP server with signed receipts and offline verification
+- [verify-action](https://github.com/idemcore/verify-action): GitHub Action for offline receipt checks in your repository
+- [n8n-nodes-idemcore](https://github.com/idemcore/n8n-nodes-idemcore): n8n community node with signed receipts and offline checks
