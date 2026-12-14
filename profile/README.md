@@ -4,6 +4,10 @@
 
 Every generated or scored token comes with a verifiable per-token receipt: a hash log that anyone can recompute and compare, without having to trust us.
 
+[![GitHub stars](https://img.shields.io/github/stars/idemcore/idemcore-verifier?style=flat&label=verifier%20stars)](https://github.com/idemcore/idemcore-verifier/stargazers)
+
+If you find the verifier useful, please [star it on GitHub](https://github.com/idemcore/idemcore-verifier).
+
 - **Website:** <https://idemcore.net>
 - **Console:** <https://console.idemcore.net>
 - **API docs (beta):** <https://idemcore.net/docs>
