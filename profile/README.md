@@ -15,7 +15,7 @@ If you find the verifier useful, please [star it on GitHub](https://github.com/i
 - **Verifier (open source, dependency-free Python):** <https://github.com/idemcore/idemcore-verifier>
 - **Paper:** <https://doi.org/10.5281/zenodo.23851128>
 - **Security & privacy:** [Security](https://idemcore.net/security) · [Privacy Policy](https://idemcore.net/privacy)
-- **Contact:** [don.wick@idemcore.net](mailto:don.wick@idemcore.net)
+- **Contact:** [dev@idemcore.net](mailto:dev@idemcore.net)
 
 ## Verify the published measurements
 
